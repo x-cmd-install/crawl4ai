@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.9.6"
   latestRelease: "v0.9.6"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T16:43:17Z
+  collectedAt: 2026-12-02T21:51:37Z
 timeline:
   created: 2024-05-09
   lastCommit: 2026-11-23
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-11-20
   lastPrerelease: 
 popularity:
-  star: 88283
+  star: 88393
   watcher: 424
-  fork: 9218
+  fork: 9235
   release: 24
-  contributor: 109
-  pullRequest: 1037
-  issue: 1107
+  contributor: 108
+  pullRequest: 1038
+  issue: 1102
 language:
   Python: 4843637
   JavaScript: 36080
@@ -30,63 +30,63 @@ language:
 totalBytes: 4898892
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 1
-    mergedPR: 33
-    openPR: 87
-    closedIssue: 15
-    openIssue: 21
-    commit: 54
+    mergedPR: 28
+    openPR: 90
+    closedIssue: 11
+    openIssue: 20
+    commit: 50
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 2
-    mergedPR: 59
-    openPR: 165
-    closedIssue: 36
-    openIssue: 31
-    commit: 117
+    mergedPR: 55
+    openPR: 168
+    closedIssue: 32
+    openIssue: 30
+    commit: 113
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 3
-    mergedPR: 82
-    openPR: 188
-    closedIssue: 53
-    openIssue: 34
-    commit: 178
+    mergedPR: 78
+    openPR: 192
+    closedIssue: 49
+    openIssue: 33
+    commit: 174
   last180d:
-    since: 2026-06-04
-    release: 9
-    mergedPR: 125
-    openPR: 256
-    closedIssue: 86
-    openIssue: 50
-    commit: 253
+    since: 2026-06-05
+    release: 7
+    mergedPR: 120
+    openPR: 260
+    closedIssue: 82
+    openIssue: 49
+    commit: 249
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 13
-    mergedPR: 176
-    openPR: 311
-    closedIssue: 167
-    openIssue: 56
-    commit: 485
+    mergedPR: 172
+    openPR: 315
+    closedIssue: 163
+    openIssue: 55
+    commit: 481
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 24
-    mergedPR: 292
-    openPR: 313
-    closedIssue: 774
-    openIssue: 61
+    mergedPR: 288
+    openPR: 317
+    closedIssue: 769
+    openIssue: 60
     commit: 1469
 total:
   release: 24
-  mergedPR: 319
-  openPR: 313
-  closedIssue: 1046
-  openIssue: 61
+  mergedPR: 315
+  openPR: 317
+  closedIssue: 1042
+  openIssue: 60
   commit: 1922
 ---
 path: /home/runner/.x-repo/github.com/unclecode/crawl4ai
-collectedAt: 2026-12-01T16:43:36Z
+collectedAt: 2026-12-02T21:51:47Z
 loc:
   Python:
     code: 119497
