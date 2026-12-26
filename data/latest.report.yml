@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.9.7"
   latestRelease: "v0.9.7"
   latestPrerelease: ""
-  collectedAt: 2026-12-25T06:21:21Z
+  collectedAt: 2026-12-26T06:08:11Z
 timeline:
   created: 2024-05-09
   lastCommit: 2026-12-24
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-12-24
   lastPrerelease: 
 popularity:
-  star: 89395
+  star: 89437
   watcher: 423
-  fork: 9381
+  fork: 9395
   release: 25
   contributor: 119
-  pullRequest: 1150
+  pullRequest: 1165
   issue: 1134
 language:
   Python: 4995024
@@ -30,63 +30,63 @@ language:
 totalBytes: 5050284
 recent:
   last30d:
-    since: 2026-11-25
+    since: 2026-11-26
     release: 1
-    mergedPR: 27
-    openPR: 100
+    mergedPR: 35
+    openPR: 98
     closedIssue: 18
     openIssue: 18
     commit: 52
   last60d:
-    since: 2026-10-26
+    since: 2026-10-27
     release: 2
-    mergedPR: 73
-    openPR: 176
-    closedIssue: 47
+    mergedPR: 80
+    openPR: 181
+    closedIssue: 46
     openIssue: 24
     commit: 136
   last90d:
-    since: 2026-09-26
+    since: 2026-09-27
     release: 3
-    mergedPR: 97
-    openPR: 241
+    mergedPR: 105
+    openPR: 246
     closedIssue: 68
-    openIssue: 32
+    openIssue: 31
     commit: 204
   last180d:
-    since: 2026-06-28
+    since: 2026-06-29
     release: 7
-    mergedPR: 153
-    openPR: 313
+    mergedPR: 159
+    openPR: 317
     closedIssue: 102
     openIssue: 48
     commit: 306
   last360d:
-    since: 2025-12-30
+    since: 2025-12-31
     release: 13
-    mergedPR: 206
-    openPR: 375
+    mergedPR: 214
+    openPR: 379
     closedIssue: 186
     openIssue: 54
     commit: 521
   last720d:
-    since: 2025-01-04
+    since: 2025-01-05
     release: 25
-    mergedPR: 318
-    openPR: 377
-    closedIssue: 745
+    mergedPR: 326
+    openPR: 381
+    closedIssue: 744
     openIssue: 59
     commit: 1498
 total:
   release: 25
-  mergedPR: 353
-  openPR: 377
+  mergedPR: 361
+  openPR: 381
   closedIssue: 1075
   openIssue: 59
   commit: 2026
 ---
 path: /home/runner/.x-repo/github.com/unclecode/crawl4ai
-collectedAt: 2026-12-25T06:21:34Z
+collectedAt: 2026-12-26T06:08:21Z
 loc:
   Python:
     code: 122510
