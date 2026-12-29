@@ -37,22 +37,22 @@ Total: **163,931** lines of code across **691** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 89,508 · **Forks**: 9,418 · **Open issues**: 1,140 · **Contributors**: 119
+- **Stars**: 89,549 · **Forks**: 9,428 · **Open issues**: 1,141 · **Contributors**: 119
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 361 · **Open PRs**: 409 · **Closed issues**: 1075 · **Open issues**: 65 · **Commits**: 2026
+- **Releases**: 25 · **Merged PRs**: 361 · **Open PRs**: 419 · **Closed issues**: 1075 · **Open issues**: 66 · **Commits**: 2026
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 34 | 125 | 15 | 24 | 37 |
-| last60d | 2026-10-29 | 2 | 76 | 200 | 44 | 29 | 123 |
-| 90d | 2026-09-29 | 3 | 104 | 273 | 66 | 37 | 194 |
-| last180d | 2026-07-01 | 7 | 158 | 344 | 102 | 54 | 301 |
-| 360d | 2026-01-02 | 13 | 214 | 407 | 186 | 60 | 519 |
-| last720d | 2025-01-07 | 25 | 326 | 409 | 732 | 65 | 1488 |
+| 30d | 2026-11-29 | 1 | 33 | 133 | 13 | 24 | 37 |
+| last60d | 2026-10-30 | 2 | 74 | 209 | 42 | 30 | 123 |
+| 90d | 2026-09-30 | 3 | 103 | 280 | 65 | 38 | 194 |
+| last180d | 2026-07-02 | 7 | 158 | 354 | 102 | 55 | 301 |
+| 360d | 2026-01-03 | 13 | 214 | 417 | 186 | 61 | 519 |
+| last720d | 2025-01-08 | 25 | 326 | 419 | 726 | 66 | 1483 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for crawl4ai lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:53:04Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:20:08Z._
